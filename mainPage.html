@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>To Do List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Outfit:wght@100..900&family=Ovo&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="background-image">
+        <div class="content-of-page">
+            <nav>
+            <div class="navbar">
+                <div class="img-para1">
+                    <div><img class="logo-image" src="to do logo.png" alt="to do logo"></div>
+                    <div><p class="app-name">Task Flow</p></div>
+                </div>
+                <div>
+                    <button class="log-in-btn">Log in</button>
+                </div>
+            </div>
+        </nav>
+         <main>
+            <div class="card1 card2">
+                <div class="card-content">
+                <p class="para1">Organize your tasks effortlessly.</p>
+                <p class="para2">Add, complete and manage your tasks.Let's get things done!</p>
+                <div class="container container1">
+                    <div class="row">
+                         <div class="col-lg-9 col-md-9"> <input type="text" id="input"></div>
+                         <div class="col-lg-3 col-md-3 btn01"><button id="btn1"> + add task</button></div>
+                    </div>
+                </div>
+                 <ul id="ul"> </ul>
+                </div>
+            </div>
+        </main>
+        </div>
+
+    </div>
+    
+  </body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script>
+     const btn1 = document.getElementById("btn1")
+    btn1.addEventListener("click", function () {
+        const input = document.getElementById("input").value
+        const list = document.getElementById("ul")
+        const li = document.createElement("li")
+        list.appendChild(li)
+        li.innerHTML = `
+    <p> ${input} </p>
+    <button id="check"><i class="fa-solid fa-circle-check"></i></button>
+    <button id="update"><i class="fa-solid fa-pencil"></i></button>
+    <button id="delete"><i class="fa-solid fa-trash-can"></i></button>
+`;
+        const delete1 = li.querySelector("#delete")
+        delete1.addEventListener("click", function () {
+            li.remove()
+        })
+
+        const value = li.querySelector("#update")
+        value.addEventListener("click", function () {
+            const value1 = prompt("Enter new value :");
+            li.firstElementChild.innerHTML = `
+             <p> ${value1} </p>
+            `
+        })
+
+        const check = li.querySelector("#check")
+        check.addEventListener("click",function(){
+        li.firstElementChild.style.textDecoration = "line-through"
+        })
+
+    })
+    
+
+   
+
+  </script>
+</html>

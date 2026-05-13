@@ -1,0 +1,222 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+}
+.background-image{
+    height: 100vh;
+    background-image: url("background image.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.logo-image{
+    width: 100px;
+}
+.app-name{
+    color: white;
+    margin-left: -20px;
+    margin-top: 15px;
+    font-size: 20px;
+}
+.content-of-page{
+    width: min(90%, 1000px);
+   margin-inline: auto;
+}
+.img-para1{
+    display: flex;
+    align-items: center;
+}
+.log-in-btn{
+    color: White;
+    background-color: rgba(255, 255, 255, 0.311);
+    border: 1px solid rgba(255, 255, 255, 0.311);
+    height: 45px;
+    border-radius: 25px;
+    padding: 0px 20px 0px 20px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0px 30px 0px;
+    margin-left: -40px;
+}
+.para1{
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+}
+.para2{
+    color: white;
+    font-size: 17px;
+}
+.card-content{
+    text-align: center;
+}
+.navigation-button{
+    color: white;
+    background: linear-gradient(to right, #894BEE, #516FF1);
+    height: 45px;
+    padding: 0px 20px 0px 20px;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 7px 7px 7px rgba(0, 0, 0, 0.207);
+}
+.btn-span1{
+    font-size: 12px;
+}
+.learn-para{
+    color: white;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+.btn-para-div{
+    display: flex;
+    align-items: end;
+    gap: 30px;
+    justify-content: center;
+}
+.landing-image{
+    width: 70%;
+    padding-top: 50px;
+}
+#ul{
+    list-style: none;
+    margin-left: -20px;
+}
+#input{
+    padding: 10px 15px 10px 15px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.233);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    color: white;
+}
+#btn1{
+    padding: 10px 15px 10px 15px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #8550E2,#5570E3);
+    border: none;
+    text-transform: capitalize;
+    color: white;
+}
+#delete{
+    background-color: #9B3F4A;
+    border: 1px solid #9B3F4A;
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 7px;
+    font-size: 15px;
+}
+#update{
+    background-color: rgba(255, 255, 255, 0.233);
+    border: 1px solid rgba(255, 255, 255, 0.233);
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 7px;
+    font-size: 15px;
+}
+li{
+    color: white;
+    padding: 10px 15px 10px 15px;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.233);
+    border: 1px solid rgba(255, 255, 255, 0.233);
+    margin-top: 20px;
+    border-radius: 10px;
+}
+#check{
+    background-color: #46A972;
+    border: 1px solid #46A972;
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 7px;
+    font-size: 15px;
+}
+.card3{
+    padding: 30px 80px 0px 80px;
+    height: 80vh;
+    background-color: rgba(255, 255, 255, 0.216);
+    border: 1px solid rgba(255, 255, 255, 0.216);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    display: block;
+    backdrop-filter: blur(12px);
+    overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+.card1{
+    background-color: rgba(255, 255, 255, 0.216);
+    border: 1px solid rgba(255, 255, 255, 0.216);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    display: block;
+    backdrop-filter: blur(12px);
+    overflow: hidden;
+}
+.card2{
+    height: 75vh;
+    padding: 30px;
+    overflow-y: auto;
+    overflow-x: hidden; 
+}
+.card2::-webkit-scrollbar{
+    width: 8px;
+}
+.card2::-webkit-scrollbar-thumb{
+    background-color: #081245;
+    border-radius: 20px;
+}
+.card2::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 20px;
+    margin: 15px 0; 
+}
+
+
+
+
+
+
+
+
+@media (max-width: 767px) {
+    #btn1{
+        margin-top: 20px;
+    }
+    .btn01{
+        display: flex;
+        justify-content: start;
+    }
+}
+@media (max-width: 800px) {
+    .card3{
+        padding: 30px;
+    }
+    .landing-image{
+    width: 400px;
+    }
+
+}
+@media (max-width: 500px) {
+    .card3{
+        padding: 30px;
+    }
+    .landing-image{
+    width: 300px;
+    }
+    .navigation-button{
+        padding: 0px 15px 0px 15px;
+        border-radius: 30px;
+    }
+    .btn-para-div{
+    display: flex;
+    align-items: end;
+    gap: 10px;
+    justify-content: center;
+}
+
+}
